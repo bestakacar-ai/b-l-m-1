@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gece'nin Panik Atak Hikayesi</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(rgba(5,10,25,0.82), rgba(10,15,35,0.9)),
+                  url('https://i.pinimg.com/736x/c4/ba/28/c4ba2893e924229812bf170972096975.jpg') center/cover no-repeat fixed;
+      color: white;
+      min-height: 100vh;
+      padding: 40px 20px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .container {
+      max-width: 1000px;
+      width: 100%;
+      backdrop-filter: blur(12px);
+      background: rgba(8, 15, 35, 0.55);
+      border: 1px solid rgba(120,180,255,0.25);
+      border-radius: 24px;
+      padding: 40px;
+      box-shadow: 0 0 35px rgba(70,130,255,0.25);
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 3rem;
+      color: #9fd3ff;
+      margin-bottom: 15px;
+      text-shadow: 0 0 12px rgba(120,180,255,0.5);
+    }
+
+    .subtitle {
+      text-align: center;
+      color: #cfe8ff;
+      margin-bottom: 40px;
+      font-size: 1.1rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 25px;
+    }
+
+    .bubble {
+      background: rgba(20, 35, 70, 0.65);
+      border: 1px solid rgba(150,200,255,0.18);
+      border-radius: 22px;
+      padding: 25px;
+      box-shadow: 0 0 18px rgba(80,140,255,0.12);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .bubble:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 0 28px rgba(120,180,255,0.22);
+    }
+
+    .bubble h2 {
+      color: #8cc8ff;
+      margin-bottom: 15px;
+      font-size: 1.4rem;
+    }
+
+    .bubble p {
+      line-height: 1.7;
+      color: #edf6ff;
+      font-size: 1rem;
+    }
+
+    .quote {
+      margin-top: 35px;
+      text-align: center;
+      font-style: italic;
+      color: #9fcfff;
+      font-size: 1.1rem;
+      padding-top: 20px;
+      border-top: 1px solid rgba(150,200,255,0.15);
+    }
+
+    @media (max-width: 768px) {
+      h1 { font-size: 2.2rem; }
+      .container { padding: 25px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Gece'nin Sessiz Çığlığı</h1>
+    <p class="subtitle">Kilitli bir kapı, daralan duvarlar ve nefessiz kalan bir zihin...</p>
+
+    <div class="grid">
+      <div class="bubble">
+        <h2>Panik Atak Nedir?</h2>
+        <p>
+          Panik atak, aniden ortaya çıkan yoğun korku ve kaygı nöbetidir. Kişi o anda kalp krizi geçiriyormuş, nefes alamıyormuş ya da kontrolünü kaybediyormuş gibi hissedebilir. Çarpıntı, nefes darlığı, terleme, titreme, baş dönmesi, göğüs sıkışması ve ölüm korkusu en sık görülen belirtiler arasındadır. Bu durum genellikle birkaç dakika içinde zirveye ulaşır ve kişiyi hem fiziksel hem de duygusal olarak oldukça zorlayabilir.
+        </p>
+      </div>
+
+      <div class="bubble">
+        <h2>Gece'nin Yaşadığı</h2>
+        <p>
+          Gece, arkadaşının onu banyoya kilitlemesiyle en büyük korkusuyla baş başa kaldı. Dar alanın içinde sıkışıp kaldığında duvarlar üzerine geliyormuş gibi hissetti. Nefesi kesildi, kalbi hızla çarpmaya başladı ve zihni kaçacak bir yol aradı. O an yalnızca kilitli bir kapının ardında değil; kendi korkularının içinde de mahsur kalmıştı. Banyodaki sessizlik, onun için boğucu bir kabusa dönüştü.
+        </p>
+      </div>
+
+      <div class="bubble">
+        <h2>Etkileri</h2>
+        <p>
+          Panik atak sırasında yaşanan belirtiler çok gerçek ve yoğun olsa da çoğu zaman hayati tehlike oluşturmaz. Ancak sık tekrarlandığında günlük yaşamı, sosyal ilişkileri ve kişinin psikolojik dengesini ciddi şekilde etkileyebilir. Travmatik olaylar, özellikle Gece gibi kapalı alan korkusu yaşayan bireylerde bu süreci daha da ağırlaştırabilir.
+        </p>
+      </div>
+
+      <div class="bubble">
+        <h2>Destek ve İyileşme</h2>
+        <p>
+          Düzenli nefes egzersizleri, stres yönetimi, psikolojik destek ve profesyonel tedavi ile panik atak kontrol altına alınabilir. Travmayı anlamak, korkuyla yüzleşmek ve destek almak kişinin yeniden nefes almasını sağlar.
+        </p>
+      </div>
+    </div>
+
+    <div class="quote">
+      “Bazen en büyük çığlık, sessizce nefes almaya çalışırken verilir.”
+    </div>
+  </div>
+</body>
+</html>
